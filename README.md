@@ -1,6 +1,6 @@
 # Mapa de calor de viviendas de uso turístico (VUT) · Marbella
 
-**Mapa:** https://josehino.github.io/mapa-vut-marbella/
+**Mapa:** https://ammaconsulting.github.io/mapa-vut-marbella/
 
 15.457 VUT situadas en el mapa (de 15.781 inscritas), 90.180 plazas, en 3.733 parcelas catastrales (descarga del 01/10/2026).
 
